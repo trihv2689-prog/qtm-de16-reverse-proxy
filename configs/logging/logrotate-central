@@ -1,0 +1,12 @@
+# proxy: /etc/logrotate.d/central
+/var/log/central/*/*.log {
+    daily
+    rotate 7
+    compress
+    delaycompress
+    missingok
+    notifempty
+    postrotate
+        /usr/lib/rsyslog/rsyslog-rotate
+    endscript
+}
