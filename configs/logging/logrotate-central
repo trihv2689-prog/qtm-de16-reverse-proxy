@@ -1,4 +1,4 @@
-# proxy: /etc/logrotate.d/central
+# log01 (10.16.20.20): /etc/logrotate.d/central
 /var/log/central/*/*.log {
     daily
     rotate 7
